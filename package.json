@@ -1,0 +1,35 @@
+{
+  "name": "hackathon-social-playbook",
+  "version": "1.0.0",
+  "description": "AI skill that generates a complete 4-week X social media playbook for newly submitted Solana hackathon projects",
+  "main": "api/generate.js",
+  "scripts": {
+    "dev": "node api/generate.js",
+    "start": "node api/generate.js"
+  },
+  "dependencies": {
+    "openai": "^4.47.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "solana",
+    "hackathon",
+    "social-media",
+    "x-twitter",
+    "content-strategy",
+    "colosseum",
+    "sagapad",
+    "ai-skill"
+  ],
+  "author": "namangourh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/namangourh/hackathon-social-playbook"
+  }
+}

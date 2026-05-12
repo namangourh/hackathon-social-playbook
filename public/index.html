@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hackathon Social Playbook — SagaPad Skill</title>
+  <meta name="description" content="Generate a complete 4-week X social media playbook for your Solana hackathon project. Powered by patterns from past Colosseum hackathon winners." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background mesh -->
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="mesh-orb mesh-orb-1"></div>
+    <div class="mesh-orb mesh-orb-2"></div>
+    <div class="mesh-orb mesh-orb-3"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo-group">
+        <div class="logo-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 2L25 8.5V19.5L14 26L3 19.5V8.5L14 2Z" stroke="url(#grad1)" stroke-width="1.5" fill="none"/>
+            <circle cx="14" cy="14" r="4" fill="url(#grad1)"/>
+            <defs>
+              <linearGradient id="grad1" x1="3" y1="2" x2="25" y2="26" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#9945FF"/>
+                <stop offset="1" stop-color="#14F195"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">hackathon-social-playbook</span>
+      </div>
+      <div class="badge-group">
+        <span class="badge badge-sagapad">SagaPad Skill</span>
+        <span class="badge badge-colosseum">Colosseum Hackathon</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-tag">
+      <span class="dot"></span>
+      Powered by Colosseum winner patterns
+    </div>
+    <h1 class="hero-title">
+      Your Hackathon Project<br/>
+      <span class="gradient-text">Deserves to Go Viral</span>
+    </h1>
+    <p class="hero-sub">
+      You just shipped. Now get seen. This skill generates a personalized 4-week X strategy — narrative angles, daily posts, AMAs to join, and an engagement playbook — tailored to your project's vertical and audience.
+    </p>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Colosseum editions studied</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">4-week</span>
+        <span class="stat-label">Content calendar</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Posts written for you</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main form card -->
+  <main class="main-container">
+    <div class="card form-card" id="form-section">
+      <div class="card-header">
+        <h2 class="card-title">Tell us about your project</h2>
+        <p class="card-subtitle">Fill in the fields below — we'll handle the rest.</p>
+      </div>
+
+      <form id="playbook-form" novalidate>
+        <div class="field-grid">
+
+          <div class="field">
+            <label for="projectName" class="field-label">
+              Project Name <span class="required">*</span>
+            </label>
+            <input
+              id="projectName"
+              name="projectName"
+              type="text"
+              class="field-input"
+              placeholder="e.g. CredChain, SolSync, DeepVault"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <div class="field field-full">
+            <label for="whatItDoes" class="field-label">
+              What it does <span class="required">*</span>
+              <span class="field-hint">1–2 sentences: the problem + your solution</span>
+            </label>
+            <textarea
+              id="whatItDoes"
+              name="whatItDoes"
+              class="field-input field-textarea"
+              placeholder="e.g. CredChain lets anyone turn a PDF resume into a tamper-proof, pay-to-unlock credential anchored on Solana — with all AI running locally via QVAC."
+              rows="3"
+              required
+            ></textarea>
+          </div>
+
+          <div class="field">
+            <label for="whoItsFor" class="field-label">
+              Who it's for <span class="required">*</span>
+              <span class="field-hint">Your primary user</span>
+            </label>
+            <input
+              id="whoItsFor"
+              name="whoItsFor"
+              type="text"
+              class="field-input"
+              placeholder="e.g. Solana developers, DeFi traders, NFT collectors"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="techStack" class="field-label">
+              Tech Stack <span class="required">*</span>
+              <span class="field-hint">Key technologies used</span>
+            </label>
+            <input
+              id="techStack"
+              name="techStack"
+              type="text"
+              class="field-input"
+              placeholder="e.g. Solana, Anchor, Next.js, IPFS, ZK proofs"
+              required
+            />
+          </div>
+
+          <div class="field field-full">
+            <label for="teamBackground" class="field-label">
+              Team Background
+              <span class="field-hint optional-label">optional</span>
+            </label>
+            <input
+              id="teamBackground"
+              name="teamBackground"
+              type="text"
+              class="field-input"
+              placeholder="e.g. Solo dev, ex-Stripe engineer, first hackathon, 2-person team"
+            />
+          </div>
+
+        </div>
+
+        <div class="form-footer">
+          <button type="submit" id="submit-btn" class="btn btn-primary">
+            <span class="btn-text">Generate My Playbook</span>
+            <span class="btn-icon" aria-hidden="true">→</span>
+          </button>
+          <p class="form-note">Usually takes 15–30 seconds</p>
+        </div>
+      </form>
+    </div>
+
+    <!-- Loading state -->
+    <div class="card loading-card" id="loading-section" style="display:none;">
+      <div class="loading-inner">
+        <div class="spinner" aria-label="Generating your playbook...">
+          <div class="spinner-ring"></div>
+        </div>
+        <h3 class="loading-title">Crafting your playbook…</h3>
+        <div class="loading-steps" id="loading-steps">
+          <div class="loading-step active" id="step-1">📖 Studying Colosseum winner patterns</div>
+          <div class="loading-step" id="step-2">🎯 Finding your narrative angle</div>
+          <div class="loading-step" id="step-3">📅 Building your 4-week calendar</div>
+          <div class="loading-step" id="step-4">✍️ Writing your first 5 posts</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Result section -->
+    <div id="result-section" style="display:none;">
+      <div class="result-toolbar">
+        <div class="result-meta">
+          <span class="result-label">Playbook for</span>
+          <span class="result-project-name" id="result-project-name"></span>
+        </div>
+        <div class="result-actions">
+          <button class="btn btn-outline" id="copy-btn" onclick="copyPlaybook()">
+            <span>Copy Markdown</span>
+          </button>
+          <button class="btn btn-outline" id="new-btn" onclick="resetForm()">
+            New Project
+          </button>
+        </div>
+      </div>
+      <div class="card result-card">
+        <div class="playbook-content" id="playbook-content"></div>
+      </div>
+    </div>
+
+    <!-- Error state -->
+    <div class="card error-card" id="error-section" style="display:none;">
+      <div class="error-inner">
+        <div class="error-icon">⚠️</div>
+        <h3 class="error-title">Something went wrong</h3>
+        <p class="error-msg" id="error-msg"></p>
+        <button class="btn btn-primary" onclick="resetToForm()">Try Again</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- API reference section -->
+  <section class="api-section">
+    <div class="api-inner">
+      <h2 class="api-title">Use it as an API</h2>
+      <p class="api-sub">Integrate directly into your agent or workflow.</p>
+      <div class="code-block">
+        <div class="code-header">
+          <span class="code-lang">curl</span>
+          <button class="code-copy-btn" onclick="copyCode('curl-example')">Copy</button>
+        </div>
+        <pre id="curl-example"><code>curl -X POST https://hackathon-social-playbook.vercel.app/api/generate \
+  -H "Content-Type: application/json" \
+  -d '{
+    "projectName": "CredChain",
+    "whatItDoes": "Turns a PDF resume into a tamper-proof on-chain credential with pay-to-unlock access",
+    "whoItsFor": "Solana developers and recruiters",
+    "techStack": "Solana, Anchor, IPFS, QVAC local AI, React",
+    "teamBackground": "Solo dev, first Colosseum hackathon"
+  }'</code></pre>
+      </div>
+
+      <div class="io-grid">
+        <div class="io-card">
+          <h3 class="io-title">📥 Input</h3>
+          <ul class="io-list">
+            <li><code>projectName</code> <span class="io-required">required</span></li>
+            <li><code>whatItDoes</code> <span class="io-required">required</span></li>
+            <li><code>whoItsFor</code> <span class="io-required">required</span></li>
+            <li><code>techStack</code> <span class="io-required">required</span></li>
+            <li><code>teamBackground</code> <span class="io-optional">optional</span></li>
+          </ul>
+        </div>
+        <div class="io-card">
+          <h3 class="io-title">📤 Output</h3>
+          <ul class="io-list">
+            <li>Core story angle + narrative</li>
+            <li>4-week content calendar</li>
+            <li>X Spaces & AMAs to join</li>
+            <li>Engagement playbook + account list</li>
+            <li>First 5 posts written out</li>
+            <li>24-hour quick start checklist</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>
+      Published on <a href="https://sagapad.com/skills/hackathon-social-playbook" target="_blank" rel="noopener">SagaPad Skill Marketplace</a>
+      · Built by <a href="https://github.com/namangourh" target="_blank" rel="noopener">namangourh</a>
+      · <a href="https://github.com/namangourh/hackathon-social-playbook" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
